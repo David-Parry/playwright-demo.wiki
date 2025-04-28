@@ -1,7 +1,9 @@
 # Corporate Development Best Practices
 ## Mandatory Rules
 **Scope** - The scope of this rule apply to every Sub-Directory whose parent directory is named `Addhoc Updaters`.
+
 **BCP Table Modification Rule** - Any changes to SQL files under the `Adhoc Updaters` folder must be reviewed for the following violation:
+
 1. If the SQL changes contain `INSERT`, `UPDATE`, `DELETE`, or `ALTER` statements:
    - Identify the table name being modified
    - Check the Tables parent folder for a folder named after the table (*.tablename)
